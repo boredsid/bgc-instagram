@@ -1,0 +1,17 @@
+name = "bgc-instagram"
+main = "src/index.ts"
+compatibility_date = "2025-04-01"
+workers_dev = true
+
+[observability]
+enabled = true
+
+[vars]
+SUPABASE_URL = "https://yhgtwqdsnrslcgdvmunz.supabase.co"
+
+# Secrets (set via `wrangler secret put <NAME>`):
+#   IG_VERIFY_TOKEN   — string you make up, also entered in Meta dashboard webhook config
+#   IG_APP_SECRET     — Meta app secret (App settings → Basic)
+#   IG_ACCESS_TOKEN   — long-lived IG user access token (starts with IGAA…)
+#   ANTHROPIC_API_KEY — sk-ant-… from console.anthropic.com
+#   SUPABASE_ANON_KEY — public anon key from Supabase (same as PUBLIC_SUPABASE_ANON_KEY in main site)
